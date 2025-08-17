@@ -1,0 +1,4 @@
+What is the highest-grossing film of all time?
+What is the average worldwide gross of the films listed?
+How many of the films were released after the year 2000?
+Plot a scatterplot of Year vs Worldwide Gross with a rolling mean.
